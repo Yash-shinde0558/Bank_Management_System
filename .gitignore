@@ -5,5 +5,4 @@ out/
 work-classes/
 
 # Local dependencies and secrets
-lib/*.jar
 .env
