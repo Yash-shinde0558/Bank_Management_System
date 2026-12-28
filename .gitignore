@@ -1,0 +1,9 @@
+# IntelliJ and build output
+.idea/
+*.iml
+out/
+build/
+
+# Local secrets
+.env
+work-classes/
